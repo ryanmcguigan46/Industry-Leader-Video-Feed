@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:41:51.485Z",
+  "generatedAt": "2026-11-29T19:01:13.749Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "44U6BDnqBko",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "iPhone 18 Pro Max: New Pro camera and the longest battery life ever in an iPhone",
+      "published": "2026-11-28T21:00:35+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/44U6BDnqBko/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=44U6BDnqBko"
+    },
     {
       "videoId": "qPSI_u2aGTA",
       "leaderId": "jensen-huang",
