@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:08:19.741Z",
+  "generatedAt": "2026-12-04T19:37:26.786Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -47,136 +47,224 @@
   ],
   "videos": [
     {
-      "videoId": "4WYkWDsXSRI",
+      "videoId": "HyOg_PdrvGg",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
-      "published": "2026-12-03T02:47:25+00:00",
+      "title": "Get started with dots in 5 minutes",
+      "published": "2026-12-04T18:00:05+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/HyOg_PdrvGg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+    },
+    {
+      "videoId": "aPfqZtT6OSc",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "Know your @premierleague legends?",
+      "published": "2026-12-04T17:30:39+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/aPfqZtT6OSc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aPfqZtT6OSc"
+    },
+    {
+      "videoId": "JCR6OzPjFsI",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "POV: You’re spending the holidays in a haunted castle 🕯️",
+      "published": "2026-12-04T16:59:43+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/JCR6OzPjFsI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JCR6OzPjFsI"
+    },
+    {
+      "videoId": "Efe2pHyF1Os",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "He Set Out to Save His Family’s Farm. His Instagram Community Showed Up.",
+      "published": "2026-12-04T16:15:17+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Efe2pHyF1Os/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Efe2pHyF1Os"
+    },
+    {
+      "videoId": "82q_tzFR-BI",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "published": "2026-12-04T16:00:37+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/82q_tzFR-BI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI"
+    },
+    {
+      "videoId": "la8wDFOcAbM",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "published": "2026-12-04T07:00:38+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/la8wDFOcAbM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM"
+    },
+    {
+      "videoId": "Y0TCFh57s2A",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+      "published": "2026-12-04T07:00:26+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Y0TCFh57s2A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A"
+    },
+    {
+      "videoId": "7WAElql7uJM",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+      "published": "2026-12-04T07:00:15+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/7WAElql7uJM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7WAElql7uJM"
+    },
+    {
+      "videoId": "rjs6HzIq_xc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+      "published": "2026-12-04T07:00:12+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/rjs6HzIq_xc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc"
+    },
+    {
+      "videoId": "tivikEpFTIY",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+      "published": "2026-12-04T07:00:10+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/tivikEpFTIY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tivikEpFTIY"
+    },
+    {
+      "videoId": "Rfe_6ItDEiI",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "published": "2026-12-04T03:46:51+00:00",
       "source": "OpenAI",
       "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/4WYkWDsXSRI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI"
+      "thumb": "https://i.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI"
     },
     {
-      "videoId": "RF7Tv4AF4tU",
+      "videoId": "1Wg2EFB9hvs",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Building Pico Cam with Codex",
-      "published": "2026-12-03T01:06:40+00:00",
+      "title": "Built-in delegation with Decisions",
+      "published": "2026-12-04T02:50:36+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/RF7Tv4AF4tU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
+      "thumb": "https://i.ytimg.com/vi/1Wg2EFB9hvs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs"
     },
     {
-      "videoId": "oAZtaKR4Ws4",
+      "videoId": "KaJxrRVUeDE",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Inside Quadrillion’s “research lab in a box”",
-      "published": "2026-12-02T23:49:37+00:00",
+      "title": "Built-in delegation with Responses",
+      "published": "2026-12-04T02:50:36+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/oAZtaKR4Ws4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4"
+      "thumb": "https://i.ytimg.com/vi/KaJxrRVUeDE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE"
     },
     {
-      "videoId": "NXDwvNO4_HI",
+      "videoId": "Sxn7LP2ijrg",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Unleash your creativity with Codex",
-      "published": "2026-12-02T20:42:54+00:00",
-      "source": "OpenAI",
-      "type": "Interview",
-      "thumb": "https://i.ytimg.com/vi/NXDwvNO4_HI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
-    },
-    {
-      "videoId": "psqFjxfPap0",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Meet your dot in ChatGPT | Will",
-      "published": "2026-12-02T20:17:07+00:00",
+      "title": "Evaluating GPT-Live",
+      "published": "2026-12-04T02:50:36+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/psqFjxfPap0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=psqFjxfPap0"
+      "thumb": "https://i.ytimg.com/vi/Sxn7LP2ijrg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg"
     },
     {
-      "videoId": "qPBaUNYN1JI",
+      "videoId": "_ilyEipQSSA",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Meet your dot in ChatGPT | James",
-      "published": "2026-12-02T20:17:05+00:00",
+      "title": "Client delegation",
+      "published": "2026-12-04T02:50:36+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/qPBaUNYN1JI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI"
+      "thumb": "https://i.ytimg.com/vi/_ilyEipQSSA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA"
     },
     {
-      "videoId": "iy0dhn8XQgA",
+      "videoId": "zi6kClQG76w",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Meet your dot in ChatGPT | Keith",
-      "published": "2026-12-02T20:17:03+00:00",
+      "title": "Customizing GPT-Live",
+      "published": "2026-12-04T02:50:36+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/iy0dhn8XQgA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA"
+      "thumb": "https://i.ytimg.com/vi/zi6kClQG76w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zi6kClQG76w"
     },
     {
-      "videoId": "Xt6HDJornW0",
+      "videoId": "KNXW7mRK0WE",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Meet your dot in ChatGPT | Michael",
-      "published": "2026-12-02T20:17:00+00:00",
+      "title": "Build your first voice application with GPT-Live",
+      "published": "2026-12-04T02:50:20+00:00",
       "source": "OpenAI",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Xt6HDJornW0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Xt6HDJornW0"
+      "thumb": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
     },
     {
-      "videoId": "zjEKT_R5UaU",
+      "videoId": "iuVLXY4x9ic",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Meet your dot in ChatGPT | Sarah",
-      "published": "2026-12-02T20:16:57+00:00",
+      "title": "Evolution of voice agents",
+      "published": "2026-12-04T02:50:07+00:00",
       "source": "OpenAI",
-      "type": "Interview",
-      "thumb": "https://i.ytimg.com/vi/zjEKT_R5UaU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU"
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
     },
     {
-      "videoId": "_fbg1IIJGCg",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Meet the team. Meet your dot. | OpenAI at AWS re:Invent",
-      "published": "2026-12-02T19:40:11+00:00",
-      "source": "OpenAI",
+      "videoId": "HuN0vGI3xok",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "2026 Annual Shareholder Meeting | Tesla",
+      "published": "2026-12-03T22:39:27+00:00",
+      "source": "Tesla",
       "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/_fbg1IIJGCg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_fbg1IIJGCg"
+      "thumb": "https://i.ytimg.com/vi/HuN0vGI3xok/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HuN0vGI3xok"
     },
     {
-      "videoId": "sRJADuPyIC0",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "An underrated way to use ChatGPT: From ideas to slides",
-      "published": "2026-12-02T19:04:01+00:00",
-      "source": "OpenAI",
+      "videoId": "LT1VOFzSLxo",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
+      "published": "2026-12-03T20:00:21+00:00",
+      "source": "Google",
       "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/sRJADuPyIC0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=sRJADuPyIC0"
-    },
-    {
-      "videoId": "gNIYsfPpNNA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Clay helps sales teams win with Codex and ChatGPT",
-      "published": "2026-12-02T18:10:30+00:00",
-      "source": "OpenAI",
-      "type": "Interview",
-      "thumb": "https://i.ytimg.com/vi/gNIYsfPpNNA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA"
+      "thumb": "https://i.ytimg.com/vi/LT1VOFzSLxo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LT1VOFzSLxo"
     },
     {
       "videoId": "78uR65ljtUU",
@@ -201,17 +289,6 @@
       "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI"
     },
     {
-      "videoId": "p-44TsNnK6A",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Dots are now available to Plus users worldwide.",
-      "published": "2026-12-02T14:54:43+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/p-44TsNnK6A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=p-44TsNnK6A"
-    },
-    {
       "videoId": "B8vBySs1oqg",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -221,17 +298,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=B8vBySs1oqg"
-    },
-    {
-      "videoId": "45YGVZc8Rp4",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
-      "published": "2026-12-02T02:22:32+00:00",
-      "source": "OpenAI",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/45YGVZc8Rp4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4"
     },
     {
       "videoId": "0zDPquLAT2I",
@@ -287,17 +353,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/25I8ht0uqmg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=25I8ht0uqmg"
-    },
-    {
-      "videoId": "LmvFi7__9fc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Codex Cloud Updates",
-      "published": "2026-12-01T21:29:07+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/LmvFi7__9fc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=LmvFi7__9fc"
     },
     {
       "videoId": "kIxBhbFx-d8",
@@ -905,17 +960,6 @@
       "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs"
     },
     {
-      "videoId": "N8mdDQXM7-o",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Reel of the Week | BMX ride from Meta Glasses POV",
-      "published": "2026-11-09T17:22:28+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/N8mdDQXM7-o/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=N8mdDQXM7-o"
-    },
-    {
       "videoId": "8ySMdUIF3cY",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1059,17 +1103,6 @@
       "url": "https://www.youtube.com/watch?v=dIlza2R5hFE"
     },
     {
-      "videoId": "P1s0L_RQ5MU",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Tesla Halloween Mode",
-      "published": "2026-10-29T00:46:06+00:00",
-      "source": "Tesla",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/P1s0L_RQ5MU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=P1s0L_RQ5MU"
-    },
-    {
       "videoId": "WzuIZLoHqqA",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -1125,17 +1158,6 @@
       "url": "https://www.youtube.com/watch?v=nBmS3DOebLc"
     },
     {
-      "videoId": "fKYjE9_qNSg",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "3 Google Search study hacks for students 📚",
-      "published": "2026-10-27T20:22:06+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/fKYjE9_qNSg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fKYjE9_qNSg"
-    },
-    {
       "videoId": "efoVuiBuFkc",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -1169,17 +1191,6 @@
       "url": "https://www.youtube.com/watch?v=xWfNhWn88Bc"
     },
     {
-      "videoId": "dQMYDBGX0uk",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Tap to pause to find your Halloween costume 🎃",
-      "published": "2026-10-26T19:05:19+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/dQMYDBGX0uk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dQMYDBGX0uk"
-    },
-    {
       "videoId": "aCNvcXxTSlE",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -1211,17 +1222,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/l7HGtHMDx38/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=l7HGtHMDx38"
-    },
-    {
-      "videoId": "CEEP7RecnFM",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "How TK Elevator technicians use agentic AI to prepare for every job",
-      "published": "2026-10-22T12:02:58+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/CEEP7RecnFM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=CEEP7RecnFM"
     }
   ],
   "warnings": [
