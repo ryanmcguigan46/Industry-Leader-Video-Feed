@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:37:26.786Z",
+  "generatedAt": "2026-12-05T19:07:20.962Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -47,10 +47,43 @@
   ],
   "videos": [
     {
+      "videoId": "L9gUT4N1Duk",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
+      "published": "2026-12-05T16:05:36+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/L9gUT4N1Duk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk"
+    },
+    {
+      "videoId": "QJq0GJ9Gmmw",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "Steven Gerrard on choosing Hall of Fame legends",
+      "published": "2026-12-05T14:00:25+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/QJq0GJ9Gmmw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QJq0GJ9Gmmw"
+    },
+    {
+      "videoId": "v_8JKG3rwQc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "published": "2026-12-04T22:31:42+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc"
+    },
+    {
       "videoId": "HyOg_PdrvGg",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Get started with dots in 5 minutes",
+      "title": "Getting started with dots",
       "published": "2026-12-04T18:00:05+00:00",
       "source": "OpenAI",
       "type": "Talk",
@@ -232,17 +265,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
-    },
-    {
-      "videoId": "iuVLXY4x9ic",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Evolution of voice agents",
-      "published": "2026-12-04T02:50:07+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
     },
     {
       "videoId": "HuN0vGI3xok",
@@ -595,17 +617,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/VPYhT7UWyzo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VPYhT7UWyzo"
-    },
-    {
-      "videoId": "IArSmPMHQug",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "How Eli Lilly and Company Accelerates Drug Discovery with NVIDIA",
-      "published": "2026-11-24T16:37:31+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/IArSmPMHQug/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=IArSmPMHQug"
     },
     {
       "videoId": "Ay6JlZM4Qks",
@@ -1211,17 +1222,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/3pQYJ_Um7YI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3pQYJ_Um7YI"
-    },
-    {
-      "videoId": "l7HGtHMDx38",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "Building smarter tools for the way we work",
-      "published": "2026-10-23T16:54:02+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/l7HGtHMDx38/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=l7HGtHMDx38"
     }
   ],
   "warnings": [
