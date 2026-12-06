@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:07:20.962Z",
+  "generatedAt": "2026-12-06T19:04:22.174Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "oXqDllZfe5g",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "published": "2026-12-06T16:13:59+00:00",
+      "source": "a16z",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/oXqDllZfe5g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
+    },
     {
       "videoId": "L9gUT4N1Duk",
       "leaderId": "jensen-huang",
