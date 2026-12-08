@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:21:25.934Z",
+  "generatedAt": "2026-12-08T22:14:28.427Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,72 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "xs5EmF0Wg_g",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Sierra used Codex to test 100+ pull requests",
+      "published": "2026-12-08T18:38:59+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g"
+    },
+    {
+      "videoId": "jMTZpXBFiaw",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Sierra built role-based access control in 2 days with Codex",
+      "published": "2026-12-08T18:37:36+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw"
+    },
+    {
+      "videoId": "rlro5E4qhkw",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+      "published": "2026-12-08T17:54:40+00:00",
+      "source": "NVIDIA",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/rlro5E4qhkw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rlro5E4qhkw"
+    },
+    {
+      "videoId": "bZEEQGVNAdA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How ChatGPT saved my wedding",
+      "published": "2026-12-08T15:42:57+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/bZEEQGVNAdA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA"
+    },
+    {
+      "videoId": "3GC2Km67WVk",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+      "published": "2026-12-08T01:51:13+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/3GC2Km67WVk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk"
+    },
+    {
+      "videoId": "QBOMbphmJQI",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+      "published": "2026-12-08T00:14:47+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/QBOMbphmJQI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI"
+    },
     {
       "videoId": "Jc46W--7qZ8",
       "leaderId": "jensen-huang",
@@ -160,7 +226,7 @@
       "videoId": "oXqDllZfe5g",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
       "published": "2026-12-06T16:13:59+00:00",
       "source": "a16z",
       "type": "Press",
@@ -333,50 +399,6 @@
       "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs"
     },
     {
-      "videoId": "KaJxrRVUeDE",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Built-in delegation with Responses",
-      "published": "2026-12-04T02:50:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/KaJxrRVUeDE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE"
-    },
-    {
-      "videoId": "Sxn7LP2ijrg",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Evaluating GPT-Live",
-      "published": "2026-12-04T02:50:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Sxn7LP2ijrg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg"
-    },
-    {
-      "videoId": "_ilyEipQSSA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Client delegation",
-      "published": "2026-12-04T02:50:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/_ilyEipQSSA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA"
-    },
-    {
-      "videoId": "zi6kClQG76w",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Customizing GPT-Live",
-      "published": "2026-12-04T02:50:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/zi6kClQG76w/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zi6kClQG76w"
-    },
-    {
       "videoId": "HuN0vGI3xok",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -520,17 +542,6 @@
       "url": "https://www.youtube.com/watch?v=PGrboy9AscU"
     },
     {
-      "videoId": "c_D02NbFzhk",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
-      "published": "2026-12-01T20:08:41+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/c_D02NbFzhk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=c_D02NbFzhk"
-    },
-    {
       "videoId": "S-qFGEr6Z7o",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -540,28 +551,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/S-qFGEr6Z7o/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=S-qFGEr6Z7o"
-    },
-    {
-      "videoId": "wuFZicS5nRs",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA cuPlasma: Accelerating Fusion Energy Simulation",
-      "published": "2026-12-01T19:39:39+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/wuFZicS5nRs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wuFZicS5nRs"
-    },
-    {
-      "videoId": "9gyWzBiJyHA",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA DSX POD: Faster Deployment With Factory-Built Containers",
-      "published": "2026-12-01T19:32:40+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/9gyWzBiJyHA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=9gyWzBiJyHA"
     },
     {
       "videoId": "R6NGpXDSfIQ",
