@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:04:22.174Z",
+  "generatedAt": "2026-12-08T00:21:25.934Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,116 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "Jc46W--7qZ8",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "published": "2026-12-07T22:57:00+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/Jc46W--7qZ8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8"
+    },
+    {
+      "videoId": "qZKrIWPAMtc",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
+      "published": "2026-12-07T21:46:45+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/qZKrIWPAMtc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc"
+    },
+    {
+      "videoId": "rS0mS78XcGY",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "published": "2026-12-07T20:26:37+00:00",
+      "source": "OpenAI",
+      "type": "Speech",
+      "thumb": "https://i.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+    },
+    {
+      "videoId": "L3HA-SeP1wo",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Sam Altman.",
+      "published": "2026-12-07T20:03:14+00:00",
+      "source": "a16z",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/L3HA-SeP1wo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=L3HA-SeP1wo"
+    },
+    {
+      "videoId": "4LVEgiv-SjE",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "22 questions with the person behind the 🤗",
+      "published": "2026-12-07T17:24:37+00:00",
+      "source": "NVIDIA",
+      "type": "Interview",
+      "thumb": "https://i.ytimg.com/vi/4LVEgiv-SjE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE"
+    },
+    {
+      "videoId": "Jq9D97LSjQg",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "What makes a @premierleague legend?",
+      "published": "2026-12-07T17:05:24+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Jq9D97LSjQg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Jq9D97LSjQg"
+    },
+    {
+      "videoId": "eftyt10Yg-4",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
+      "published": "2026-12-07T17:00:30+00:00",
+      "source": "NVIDIA",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/eftyt10Yg-4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eftyt10Yg-4"
+    },
+    {
+      "videoId": "WZJYnB_Xme8",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "published": "2026-12-07T17:00:01+00:00",
+      "source": "NVIDIA",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/WZJYnB_Xme8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8"
+    },
+    {
+      "videoId": "My0x4AyITVk",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "AI Is Changing the Future of Encryption",
+      "published": "2026-12-07T15:20:06+00:00",
+      "source": "a16z",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/My0x4AyITVk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=My0x4AyITVk"
+    },
+    {
+      "videoId": "NU07TAN2-Co",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "Beyond the stats in the Premier League Hall of Fame",
+      "published": "2026-12-07T14:01:41+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/NU07TAN2-Co/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NU07TAN2-Co"
+    },
     {
       "videoId": "oXqDllZfe5g",
       "leaderId": "sam-altman",
@@ -267,17 +377,6 @@
       "url": "https://www.youtube.com/watch?v=zi6kClQG76w"
     },
     {
-      "videoId": "KNXW7mRK0WE",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Build your first voice application with GPT-Live",
-      "published": "2026-12-04T02:50:20+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
-    },
-    {
       "videoId": "HuN0vGI3xok",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -413,7 +512,7 @@
       "videoId": "PGrboy9AscU",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
-      "title": "How NVIDIA and CrowdStrike Check Agent Actions in Real Time",
+      "title": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
       "published": "2026-12-01T20:19:05+00:00",
       "source": "NVIDIA",
       "type": "Talk",
@@ -424,7 +523,7 @@
       "videoId": "c_D02NbFzhk",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
-      "title": "Who Decides What an Agent Can Do?",
+      "title": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
       "published": "2026-12-01T20:08:41+00:00",
       "source": "NVIDIA",
       "type": "Talk",
@@ -465,17 +564,6 @@
       "url": "https://www.youtube.com/watch?v=9gyWzBiJyHA"
     },
     {
-      "videoId": "YBcc-ozb5y4",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Official Opening Video | NVIDIA GTC Washington, D.C. 2026",
-      "published": "2026-12-01T19:03:37+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/YBcc-ozb5y4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YBcc-ozb5y4"
-    },
-    {
       "videoId": "R6NGpXDSfIQ",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -498,17 +586,6 @@
       "url": "https://www.youtube.com/watch?v=F0TV4f4l8eI"
     },
     {
-      "videoId": "Qr4xU7lJi7o",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA GTC DC starts on Tuesday. Who's ready?",
-      "published": "2026-11-29T21:13:27+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/Qr4xU7lJi7o/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o"
-    },
-    {
       "videoId": "44U6BDnqBko",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -518,28 +595,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/44U6BDnqBko/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=44U6BDnqBko"
-    },
-    {
-      "videoId": "qPSI_u2aGTA",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Sharing code gives more people a chance to spot problems and fix them.",
-      "published": "2026-11-28T17:03:54+00:00",
-      "source": "NVIDIA",
-      "type": "Interview",
-      "thumb": "https://i.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
-    },
-    {
-      "videoId": "sHWEMk0l2iU",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.",
-      "published": "2026-11-27T18:06:08+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/sHWEMk0l2iU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU"
     },
     {
       "videoId": "_Bap4F2gaUk",
@@ -584,17 +639,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/oAruxERyZOc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oAruxERyZOc"
-    },
-    {
-      "videoId": "5_peDo1mukg",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "One name. Two worlds. A shared commitment to safety. 🏔️🚗",
-      "published": "2026-11-25T16:00:36+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/5_peDo1mukg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5_peDo1mukg"
     },
     {
       "videoId": "FL58BOWs0Ig",
@@ -1180,17 +1224,6 @@
       "url": "https://www.youtube.com/watch?v=nBmS3DOebLc"
     },
     {
-      "videoId": "efoVuiBuFkc",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "Her cancer was 1 of 300 types, Azure helped find it | Children's Cancer Institute",
-      "published": "2026-10-27T20:03:36+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/efoVuiBuFkc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=efoVuiBuFkc"
-    },
-    {
       "videoId": "vT-o5hh1cVc",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -1211,17 +1244,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/xWfNhWn88Bc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xWfNhWn88Bc"
-    },
-    {
-      "videoId": "aCNvcXxTSlE",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "​@Seahawks 🤝 Copilot in Excel",
-      "published": "2026-10-26T16:00:39+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/aCNvcXxTSlE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aCNvcXxTSlE"
     },
     {
       "videoId": "3pQYJ_Um7YI",
