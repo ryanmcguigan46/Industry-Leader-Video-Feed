@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:14:28.427Z",
+  "generatedAt": "2026-12-10T01:19:08.714Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,160 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "zWJG0_u9ClU",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Driving Mission Impact in Government With Accelerated Computing",
+      "published": "2026-12-10T00:36:20+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/zWJG0_u9ClU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU"
+    },
+    {
+      "videoId": "7af1WflDD2U",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+      "published": "2026-12-09T22:18:23+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/7af1WflDD2U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7af1WflDD2U"
+    },
+    {
+      "videoId": "8Goad9DKtM0",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Build decision workflows with Decisions API",
+      "published": "2026-12-09T21:33:10+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0"
+    },
+    {
+      "videoId": "-bVgfKB3t-g",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+      "published": "2026-12-09T20:36:14+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/-bVgfKB3t-g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g"
+    },
+    {
+      "videoId": "Inf8K0wTALQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+      "published": "2026-12-09T18:14:05+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Inf8K0wTALQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Inf8K0wTALQ"
+    },
+    {
+      "videoId": "q3b7xJ_6svY",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How coding agents like Codex are expanding Netlify’s audience",
+      "published": "2026-12-09T18:10:59+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY"
+    },
+    {
+      "videoId": "kiNDhfHub9g",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "Meet Julius: How Curiosity Leads to Real-World Impact",
+      "published": "2026-12-09T17:33:25+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/kiNDhfHub9g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kiNDhfHub9g"
+    },
+    {
+      "videoId": "wPoXRWqbUe4",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "How to Use AI to Accelerate Quantum Computing",
+      "published": "2026-12-09T17:30:50+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/wPoXRWqbUe4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4"
+    },
+    {
+      "videoId": "AMTfk4nUYsg",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Work like hell.",
+      "published": "2026-12-09T17:00:17+00:00",
+      "source": "a16z",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/AMTfk4nUYsg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AMTfk4nUYsg"
+    },
+    {
+      "videoId": "1gU7bYJtAag",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "How is AI changing molecular discovery?",
+      "published": "2026-12-09T16:41:34+00:00",
+      "source": "NVIDIA",
+      "type": "Interview",
+      "thumb": "https://i.ytimg.com/vi/1gU7bYJtAag/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1gU7bYJtAag"
+    },
+    {
+      "videoId": "T7MbX0Lcnrc",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
+      "published": "2026-12-09T16:33:33+00:00",
+      "source": "NVIDIA",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/T7MbX0Lcnrc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=T7MbX0Lcnrc"
+    },
+    {
+      "videoId": "dZ47mLPSqGY",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+      "published": "2026-12-09T16:15:32+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/dZ47mLPSqGY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
+    },
+    {
+      "videoId": "iBSXzLx78f4",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "2026 — Year in Search",
+      "published": "2026-12-09T14:39:07+00:00",
+      "source": "Google",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/iBSXzLx78f4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iBSXzLx78f4"
+    },
+    {
+      "videoId": "5dsbNngehvs",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Now available: ChatGPT for Real Estate",
+      "published": "2026-12-08T23:25:27+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs"
+    },
     {
       "videoId": "xs5EmF0Wg_g",
       "leaderId": "sam-altman",
@@ -234,17 +388,6 @@
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
-      "videoId": "L9gUT4N1Duk",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "We gave ourselves one hour to explore NVIDIA GTC in D.C.",
-      "published": "2026-12-05T16:05:36+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/L9gUT4N1Duk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=L9gUT4N1Duk"
-    },
-    {
       "videoId": "QJq0GJ9Gmmw",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -366,39 +509,6 @@
       "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc"
     },
     {
-      "videoId": "tivikEpFTIY",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
-      "published": "2026-12-04T07:00:10+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/tivikEpFTIY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tivikEpFTIY"
-    },
-    {
-      "videoId": "Rfe_6ItDEiI",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
-      "published": "2026-12-04T03:46:51+00:00",
-      "source": "OpenAI",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI"
-    },
-    {
-      "videoId": "1Wg2EFB9hvs",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Built-in delegation with Decisions",
-      "published": "2026-12-04T02:50:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/1Wg2EFB9hvs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs"
-    },
-    {
       "videoId": "HuN0vGI3xok",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -432,17 +542,6 @@
       "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
     },
     {
-      "videoId": "XX-rJ5EK6ZI",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "A familiar face at the NVIDIA booth. 👋",
-      "published": "2026-12-02T16:35:32+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/XX-rJ5EK6ZI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI"
-    },
-    {
       "videoId": "B8vBySs1oqg",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -465,28 +564,6 @@
       "url": "https://www.youtube.com/watch?v=0zDPquLAT2I"
     },
     {
-      "videoId": "RqZM1E16sDc",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
-      "published": "2026-12-01T22:30:34+00:00",
-      "source": "NVIDIA",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/RqZM1E16sDc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc"
-    },
-    {
-      "videoId": "aW-ehZLLXQY",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
-      "published": "2026-12-01T22:06:26+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/aW-ehZLLXQY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY"
-    },
-    {
       "videoId": "jewqCAjWsPY",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -498,17 +575,6 @@
       "url": "https://www.youtube.com/watch?v=jewqCAjWsPY"
     },
     {
-      "videoId": "25I8ht0uqmg",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Reindustrializing America: Building the Factories of the Future",
-      "published": "2026-12-01T21:31:34+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/25I8ht0uqmg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=25I8ht0uqmg"
-    },
-    {
       "videoId": "kIxBhbFx-d8",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -518,28 +584,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/kIxBhbFx-d8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kIxBhbFx-d8"
-    },
-    {
-      "videoId": "_2VmshgnBWQ",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Super Agents Put Enterprise Expertise to Work With NVIDIA Agent Toolkit",
-      "published": "2026-12-01T21:12:04+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/_2VmshgnBWQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_2VmshgnBWQ"
-    },
-    {
-      "videoId": "PGrboy9AscU",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
-      "published": "2026-12-01T20:19:05+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/PGrboy9AscU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PGrboy9AscU"
     },
     {
       "videoId": "S-qFGEr6Z7o",
@@ -971,17 +1015,6 @@
       "url": "https://www.youtube.com/watch?v=3Pdpo0Ps4kI"
     },
     {
-      "videoId": "HJ4Xq1UZRJk",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Honoring Our Veterans: An Honor Flight to Washington, DC",
-      "published": "2026-11-11T01:54:29+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/HJ4Xq1UZRJk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HJ4Xq1UZRJk"
-    },
-    {
       "videoId": "YaPx9scLwfk",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -1178,17 +1211,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hnZI5uUSdEo"
-    },
-    {
-      "videoId": "Aop7fAyKn00",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Spooky Gs just dropped 🎃",
-      "published": "2026-10-28T17:07:20+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Aop7fAyKn00/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Aop7fAyKn00"
     },
     {
       "videoId": "NOUuyzWx8WI",
