@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:19:08.714Z",
+  "generatedAt": "2026-12-11T04:11:23.591Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,105 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "0Vnh9gCKV9o",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "POV: Making Custom NHL Merch with Ray-Ban Meta",
+      "published": "2026-12-10T20:05:21+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/0Vnh9gCKV9o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0Vnh9gCKV9o"
+    },
+    {
+      "videoId": "yMjaeaVdmm8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "You & Dot",
+      "published": "2026-12-10T19:07:27+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8"
+    },
+    {
+      "videoId": "ReU-yZ01OZo",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Cybercab has launched in Miami",
+      "published": "2026-12-10T18:48:33+00:00",
+      "source": "Tesla",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/ReU-yZ01OZo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ReU-yZ01OZo"
+    },
+    {
+      "videoId": "aR-FiR0kMeQ",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "published": "2026-12-10T18:45:59+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
+    },
+    {
+      "videoId": "_N3GdJBAh3E",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "What does it take to star in Year in Search? 🤔",
+      "published": "2026-12-10T17:19:35+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/_N3GdJBAh3E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_N3GdJBAh3E"
+    },
+    {
+      "videoId": "6DPaNzHxq-w",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+      "published": "2026-12-10T17:02:15+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w"
+    },
+    {
+      "videoId": "2JThQ9PPw7s",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Getting started with ChatGPT Space",
+      "published": "2026-12-10T17:00:02+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/2JThQ9PPw7s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s"
+    },
+    {
+      "videoId": "hIdVlOdnvuE",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "How AI is helping more people experience Swan Lake",
+      "published": "2026-12-10T14:02:54+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/hIdVlOdnvuE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=hIdVlOdnvuE"
+    },
+    {
+      "videoId": "3yZ9dgIt_2M",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, Sooryavanshi’s swing made him a top trending athlete 🏏 #YearInSearch",
+      "published": "2026-12-10T13:00:14+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/3yZ9dgIt_2M/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3yZ9dgIt_2M"
+    },
     {
       "videoId": "zWJG0_u9ClU",
       "leaderId": "jensen-huang",
@@ -344,17 +443,6 @@
       "url": "https://www.youtube.com/watch?v=eftyt10Yg-4"
     },
     {
-      "videoId": "WZJYnB_Xme8",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
-      "published": "2026-12-07T17:00:01+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/WZJYnB_Xme8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8"
-    },
-    {
       "videoId": "My0x4AyITVk",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
@@ -485,28 +573,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/Y0TCFh57s2A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A"
-    },
-    {
-      "videoId": "7WAElql7uJM",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-      "published": "2026-12-04T07:00:15+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/7WAElql7uJM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7WAElql7uJM"
-    },
-    {
-      "videoId": "rjs6HzIq_xc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-      "published": "2026-12-04T07:00:12+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/rjs6HzIq_xc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc"
     },
     {
       "videoId": "HuN0vGI3xok",
@@ -993,17 +1059,6 @@
       "url": "https://www.youtube.com/watch?v=4cwP_N-zfYM"
     },
     {
-      "videoId": "2U62qLtkHWY",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Joshua: Active Navy Reservist and Meta Product Management Leader",
-      "published": "2026-11-11T14:00:27+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/2U62qLtkHWY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=2U62qLtkHWY"
-    },
-    {
       "videoId": "3Pdpo0Ps4kI",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1024,17 +1079,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YaPx9scLwfk"
-    },
-    {
-      "videoId": "cnJUlm-ktKA",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "These crises were impossible to solve. Now they aren't. | Microsoft Elevate + Prosper Global",
-      "published": "2026-11-09T20:03:24+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/cnJUlm-ktKA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=cnJUlm-ktKA"
     },
     {
       "videoId": "miUjxZ2ASRs",
@@ -1158,39 +1202,6 @@
       "url": "https://www.youtube.com/watch?v=aRg5DWHAC_g"
     },
     {
-      "videoId": "0oaW9AydaEo",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Bone Voyage 💀",
-      "published": "2026-10-31T17:48:49+00:00",
-      "source": "Tesla",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/0oaW9AydaEo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0oaW9AydaEo"
-    },
-    {
-      "videoId": "22YWTc-KaNo",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Happy Halloween 🎃",
-      "published": "2026-10-31T16:11:38+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/22YWTc-KaNo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=22YWTc-KaNo"
-    },
-    {
-      "videoId": "dIlza2R5hFE",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Spider bro went to WORK 🕸️",
-      "published": "2026-10-30T12:59:58+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/dIlza2R5hFE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dIlza2R5hFE"
-    },
-    {
       "videoId": "WzuIZLoHqqA",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -1255,17 +1266,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/xWfNhWn88Bc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xWfNhWn88Bc"
-    },
-    {
-      "videoId": "3pQYJ_Um7YI",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "The new iPad mini: Thinner. Lighter. Ultraportable.",
-      "published": "2026-10-26T13:17:04+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/3pQYJ_Um7YI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3pQYJ_Um7YI"
     }
   ],
   "warnings": [
