@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:11:23.591Z",
+  "generatedAt": "2026-12-12T03:58:17.090Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,138 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "BFF6z6n0skU",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "Expert panel on preventing AI misuse | AI Safety Can't Wait",
+      "published": "2026-12-11T23:29:36+00:00",
+      "source": "Microsoft",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/BFF6z6n0skU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BFF6z6n0skU"
+    },
+    {
+      "videoId": "6sewricHfnE",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "Why AI safety needs to happen now | Microsoft Vice Chair and President Brad Smith",
+      "published": "2026-12-11T23:29:11+00:00",
+      "source": "Microsoft",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/6sewricHfnE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6sewricHfnE"
+    },
+    {
+      "videoId": "jgPRijtENYI",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-6.3 Astra at work",
+      "published": "2026-12-11T22:21:53+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
+    },
+    {
+      "videoId": "UieBPQqXqNY",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, Alex Honnold’s 101-story free solo became a top trending climb 🧗 #YearInSearch",
+      "published": "2026-12-11T22:16:26+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/UieBPQqXqNY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UieBPQqXqNY"
+    },
+    {
+      "videoId": "w8gtRpm40QA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "published": "2026-12-11T21:26:27+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA"
+    },
+    {
+      "videoId": "DGDYHz6j2-8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "published": "2026-12-11T21:07:55+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+    },
+    {
+      "videoId": "UbFxwXOqi9Y",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "published": "2026-12-11T20:30:17+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
+    },
+    {
+      "videoId": "i-dwTuumiPA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-6.3 Astra made this entire video",
+      "published": "2026-12-11T19:26:15+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA"
+    },
+    {
+      "videoId": "0WppbTW8nb4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "published": "2026-12-11T19:22:27+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
+    },
+    {
+      "videoId": "DqJv5m-Tr6s",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Introducing GPT-6.3 Astra",
+      "published": "2026-12-11T18:59:32+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+    },
+    {
+      "videoId": "vwoo2ReWY3U",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "1 Fosters and Counting: The Legacy of Simon",
+      "published": "2026-12-11T17:00:32+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/vwoo2ReWY3U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vwoo2ReWY3U"
+    },
+    {
+      "videoId": "bh7FcWQdr7A",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Breaking world records with ChatGPT",
+      "published": "2026-12-11T15:14:45+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
+    },
     {
       "videoId": "0Vnh9gCKV9o",
       "leaderId": "mark-zuckerberg",
@@ -333,17 +465,6 @@
       "url": "https://www.youtube.com/watch?v=rlro5E4qhkw"
     },
     {
-      "videoId": "bZEEQGVNAdA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How ChatGPT saved my wedding",
-      "published": "2026-12-08T15:42:57+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/bZEEQGVNAdA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA"
-    },
-    {
       "videoId": "3GC2Km67WVk",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
@@ -388,17 +509,6 @@
       "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc"
     },
     {
-      "videoId": "rS0mS78XcGY",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
-      "published": "2026-12-07T20:26:37+00:00",
-      "source": "OpenAI",
-      "type": "Speech",
-      "thumb": "https://i.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
-    },
-    {
       "videoId": "L3HA-SeP1wo",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
@@ -430,17 +540,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/Jq9D97LSjQg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Jq9D97LSjQg"
-    },
-    {
-      "videoId": "eftyt10Yg-4",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
-      "published": "2026-12-07T17:00:30+00:00",
-      "source": "NVIDIA",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/eftyt10Yg-4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eftyt10Yg-4"
     },
     {
       "videoId": "My0x4AyITVk",
@@ -487,28 +586,6 @@
       "url": "https://www.youtube.com/watch?v=QJq0GJ9Gmmw"
     },
     {
-      "videoId": "v_8JKG3rwQc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "published": "2026-12-04T22:31:42+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc"
-    },
-    {
-      "videoId": "HyOg_PdrvGg",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Getting started with dots",
-      "published": "2026-12-04T18:00:05+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/HyOg_PdrvGg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
-    },
-    {
       "videoId": "aPfqZtT6OSc",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -540,39 +617,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/Efe2pHyF1Os/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Efe2pHyF1Os"
-    },
-    {
-      "videoId": "82q_tzFR-BI",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "published": "2026-12-04T16:00:37+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/82q_tzFR-BI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI"
-    },
-    {
-      "videoId": "la8wDFOcAbM",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-      "published": "2026-12-04T07:00:38+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/la8wDFOcAbM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM"
-    },
-    {
-      "videoId": "Y0TCFh57s2A",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-      "published": "2026-12-04T07:00:26+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Y0TCFh57s2A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A"
     },
     {
       "videoId": "HuN0vGI3xok",
@@ -916,17 +960,6 @@
       "url": "https://www.youtube.com/watch?v=Jwp2aZDSVss"
     },
     {
-      "videoId": "I7ovGye-ACc",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "A moment unlike any other | Microsoft Ignite 2026",
-      "published": "2026-11-17T18:06:58+00:00",
-      "source": "Microsoft",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/I7ovGye-ACc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I7ovGye-ACc"
-    },
-    {
       "videoId": "GgGKUOqufM8",
       "leaderId": "mark-zuckerberg",
       "leaderName": "Mark Zuckerberg",
@@ -947,17 +980,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/tEXlSuqhk3w/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=tEXlSuqhk3w"
-    },
-    {
-      "videoId": "ytfzbmLCTas",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "Majorana 2 Explained: The road to 1000x improvement",
-      "published": "2026-11-16T19:27:54+00:00",
-      "source": "Microsoft",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/ytfzbmLCTas/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ytfzbmLCTas"
     },
     {
       "videoId": "vFLpMFWjEz8",
@@ -1046,17 +1068,6 @@
       "type": "Speech",
       "thumb": "https://i.ytimg.com/vi/NNdJGAuj8HU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NNdJGAuj8HU"
-    },
-    {
-      "videoId": "4cwP_N-zfYM",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "How veteran Jerry LeBlanc uses Ray-Ban Meta smart glasses to help care for his farm",
-      "published": "2026-11-11T15:48:37+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/4cwP_N-zfYM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4cwP_N-zfYM"
     },
     {
       "videoId": "3Pdpo0Ps4kI",
@@ -1191,17 +1202,6 @@
       "url": "https://www.youtube.com/watch?v=23hF7xwWauE"
     },
     {
-      "videoId": "aRg5DWHAC_g",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Double tap to break the ice, then search what’s inside ❄️",
-      "published": "2026-11-01T14:00:48+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/aRg5DWHAC_g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aRg5DWHAC_g"
-    },
-    {
       "videoId": "WzuIZLoHqqA",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -1222,50 +1222,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hnZI5uUSdEo"
-    },
-    {
-      "videoId": "NOUuyzWx8WI",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "Apple Watch Heart Rate: Morgan’s True Apple Watch Story",
-      "published": "2026-10-27T23:08:07+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/NOUuyzWx8WI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NOUuyzWx8WI"
-    },
-    {
-      "videoId": "nBmS3DOebLc",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "Apple Watch Activity Rings: Josh's True Apple Watch Story",
-      "published": "2026-10-27T23:08:07+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/nBmS3DOebLc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nBmS3DOebLc"
-    },
-    {
-      "videoId": "vT-o5hh1cVc",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "The new MacBook Pro with M6 delivers blazing-fast performance and up to 24 hours of battery life.",
-      "published": "2026-10-27T13:28:16+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/vT-o5hh1cVc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vT-o5hh1cVc"
-    },
-    {
-      "videoId": "xWfNhWn88Bc",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "The new 14” MacBook Pro with M6",
-      "published": "2026-10-27T13:16:16+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/xWfNhWn88Bc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xWfNhWn88Bc"
     }
   ],
   "warnings": [
