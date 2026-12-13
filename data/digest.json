@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:58:17.090Z",
+  "generatedAt": "2026-12-13T02:35:38.032Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "WToXCpxPB9g",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "The questions the world asked and the moments that shaped the year. #YearInSearch",
+      "published": "2026-12-12T14:00:16+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/WToXCpxPB9g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WToXCpxPB9g"
+    },
     {
       "videoId": "BFF6z6n0skU",
       "leaderId": "satya-nadella",
@@ -1169,17 +1180,6 @@
       "url": "https://www.youtube.com/watch?v=MFwdoEtxbwA"
     },
     {
-      "videoId": "wNZdVkiEZtE",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Search “Ocarina of Time” to test if you’re a true Hero of Time 🗡️",
-      "published": "2026-11-05T18:49:06+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/wNZdVkiEZtE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wNZdVkiEZtE"
-    },
-    {
       "videoId": "3NyyOZQzy_E",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1200,28 +1200,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/23hF7xwWauE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=23hF7xwWauE"
-    },
-    {
-      "videoId": "WzuIZLoHqqA",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "New MacBook Pro with PROLED XDR Display and Touch: The world’s best laptop display",
-      "published": "2026-10-28T17:25:32+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/WzuIZLoHqqA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WzuIZLoHqqA"
-    },
-    {
-      "videoId": "hnZI5uUSdEo",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "New MacBook Pro with PROLED XDR Display: The first-ever Mac with Touch",
-      "published": "2026-10-28T17:13:26+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=hnZI5uUSdEo"
     }
   ],
   "warnings": [
