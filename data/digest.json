@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:21:07.662Z",
+  "generatedAt": "2026-12-15T08:20:33.563Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,105 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "kqCv05HrLrU",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "published": "2026-12-15T00:13:44+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
+    },
+    {
+      "videoId": "HyCI00V-rDA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "published": "2026-12-14T22:52:47+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/HyCI00V-rDA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
+    },
+    {
+      "videoId": "3sRTtMl3ZXk",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "Search “dune 3” if you think you can survive Arrakis 🏜️",
+      "published": "2026-12-14T22:00:25+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/3sRTtMl3ZXk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3sRTtMl3ZXk"
+    },
+    {
+      "videoId": "24IxGmElMHE",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, Dune fans sandwalked to Search, making Dune: Part Three a top trending movie #YearInSearch",
+      "published": "2026-12-14T20:00:00+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/24IxGmElMHE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
+    },
+    {
+      "videoId": "PTuBIC_1tmc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Meet Skydive in ChatGPT",
+      "published": "2026-12-14T19:52:50+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/PTuBIC_1tmc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc"
+    },
+    {
+      "videoId": "suIHOhNhgao",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "published": "2026-12-14T19:31:56+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/suIHOhNhgao/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
+    },
+    {
+      "videoId": "pv1-9c_n2-M",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, Artemis II went to space and became a top trending mission 🚀 #YearInSearch",
+      "published": "2026-12-14T16:30:09+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/pv1-9c_n2-M/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pv1-9c_n2-M"
+    },
+    {
+      "videoId": "Z7DGtitGhp4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+      "published": "2026-12-14T16:04:39+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Z7DGtitGhp4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4"
+    },
+    {
+      "videoId": "dl9dNV0OlAs",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "LVMH and OpenAI | Bringing AI to every Maison",
+      "published": "2026-12-14T16:01:46+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/dl9dNV0OlAs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
+    },
     {
       "videoId": "WToXCpxPB9g",
       "leaderId": "sundar-pichai",
@@ -311,17 +410,6 @@
       "url": "https://www.youtube.com/watch?v=7af1WflDD2U"
     },
     {
-      "videoId": "8Goad9DKtM0",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Build decision workflows with Decisions API",
-      "published": "2026-12-09T21:33:10+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0"
-    },
-    {
       "videoId": "-bVgfKB3t-g",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
@@ -331,28 +419,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/-bVgfKB3t-g/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g"
-    },
-    {
-      "videoId": "Inf8K0wTALQ",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-      "published": "2026-12-09T18:14:05+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Inf8K0wTALQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Inf8K0wTALQ"
-    },
-    {
-      "videoId": "q3b7xJ_6svY",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How coding agents like Codex are expanding Netlify’s audience",
-      "published": "2026-12-09T18:10:59+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY"
     },
     {
       "videoId": "kiNDhfHub9g",
@@ -430,39 +496,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/iBSXzLx78f4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iBSXzLx78f4"
-    },
-    {
-      "videoId": "5dsbNngehvs",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Now available: ChatGPT for Real Estate",
-      "published": "2026-12-08T23:25:27+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5dsbNngehvs"
-    },
-    {
-      "videoId": "xs5EmF0Wg_g",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Sierra used Codex to test 100+ pull requests",
-      "published": "2026-12-08T18:38:59+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g"
-    },
-    {
-      "videoId": "jMTZpXBFiaw",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Sierra built role-based access control in 2 days with Codex",
-      "published": "2026-12-08T18:37:36+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw"
     },
     {
       "videoId": "rlro5E4qhkw",
@@ -1004,17 +1037,6 @@
       "url": "https://www.youtube.com/watch?v=vFLpMFWjEz8"
     },
     {
-      "videoId": "MJ5f8oJsDaY",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "In our element",
-      "published": "2026-11-13T19:50:09+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/MJ5f8oJsDaY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MJ5f8oJsDaY"
-    },
-    {
       "videoId": "IybC6q43-cY",
       "leaderId": "mark-zuckerberg",
       "leaderName": "Mark Zuckerberg",
@@ -1156,28 +1178,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/1JiNcQ-BbFc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1JiNcQ-BbFc"
-    },
-    {
-      "videoId": "mdSB_Fizm0A",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Google Search Task: Stargazing Edition",
-      "published": "2026-11-06T15:16:04+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/mdSB_Fizm0A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mdSB_Fizm0A"
-    },
-    {
-      "videoId": "MFwdoEtxbwA",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Happy Hunger Games 🐍",
-      "published": "2026-11-05T20:59:20+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/MFwdoEtxbwA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MFwdoEtxbwA"
     },
     {
       "videoId": "3NyyOZQzy_E",
