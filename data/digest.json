@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:57:10.172Z",
+  "generatedAt": "2026-12-16T20:10:13.106Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,105 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "80xDmkR7GbA",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Sneaky Sasquatch: Now play with friends",
+      "published": "2026-12-16T17:03:22+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/80xDmkR7GbA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=80xDmkR7GbA"
+    },
+    {
+      "videoId": "mBQf3uEftcY",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, the #NYKnicks brought the @NBA championship title home and became a top trending team 🏆",
+      "published": "2026-12-16T16:55:13+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/mBQf3uEftcY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mBQf3uEftcY"
+    },
+    {
+      "videoId": "qGPcbMvx6ew",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Brex is testing OpenAI Daybreak for security reviews",
+      "published": "2026-12-16T16:38:28+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/qGPcbMvx6ew/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qGPcbMvx6ew"
+    },
+    {
+      "videoId": "QVjQIHkpx1I",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
+      "published": "2026-12-16T16:37:59+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/QVjQIHkpx1I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I"
+    },
+    {
+      "videoId": "dh-zHx-YEYU",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "published": "2026-12-16T09:30:28+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/dh-zHx-YEYU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU"
+    },
+    {
+      "videoId": "8wvDmeVVdVY",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "published": "2026-12-16T09:30:27+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/8wvDmeVVdVY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY"
+    },
+    {
+      "videoId": "AcJdHN6pkE8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "published": "2026-12-16T09:30:25+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/AcJdHN6pkE8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8"
+    },
+    {
+      "videoId": "M3dDhUOHmF4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "published": "2026-12-16T09:30:11+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
+    },
+    {
+      "videoId": "JGBJpRMZ7iQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "published": "2026-12-16T09:30:10+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+    },
     {
       "videoId": "I_NS5anE8qU",
       "leaderId": "mark-zuckerberg",
@@ -157,39 +256,6 @@
       "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo"
     },
     {
-      "videoId": "wSk3_fZnWbw",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
-      "published": "2026-12-15T17:02:59+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/wSk3_fZnWbw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wSk3_fZnWbw"
-    },
-    {
-      "videoId": "FL5Gp-2FZyk",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How a CodeRabbit designer used Codex to ship on day one",
-      "published": "2026-12-15T16:55:52+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/FL5Gp-2FZyk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk"
-    },
-    {
-      "videoId": "lmYbIq5JTno",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Designing a Drone from Scratch with Codex",
-      "published": "2026-12-15T16:43:37+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/lmYbIq5JTno/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno"
-    },
-    {
       "videoId": "TAf-SamWKWI",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -245,28 +311,6 @@
       "url": "https://www.youtube.com/watch?v=xpsprkX3nD8"
     },
     {
-      "videoId": "kqCv05HrLrU",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
-      "published": "2026-12-15T00:13:44+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
-    },
-    {
-      "videoId": "HyCI00V-rDA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
-      "published": "2026-12-14T22:52:47+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/HyCI00V-rDA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
-    },
-    {
       "videoId": "3sRTtMl3ZXk",
       "leaderId": "sundar-pichai",
       "leaderName": "Sundar Pichai",
@@ -287,28 +331,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/24IxGmElMHE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
-    },
-    {
-      "videoId": "PTuBIC_1tmc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Meet Skydive in ChatGPT",
-      "published": "2026-12-14T19:52:50+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/PTuBIC_1tmc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc"
-    },
-    {
-      "videoId": "suIHOhNhgao",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-      "published": "2026-12-14T19:31:56+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/suIHOhNhgao/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
     },
     {
       "videoId": "pv1-9c_n2-M",
@@ -663,17 +685,6 @@
       "url": "https://www.youtube.com/watch?v=Jq9D97LSjQg"
     },
     {
-      "videoId": "My0x4AyITVk",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "AI Is Changing the Future of Encryption",
-      "published": "2026-12-07T15:20:06+00:00",
-      "source": "a16z",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/My0x4AyITVk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=My0x4AyITVk"
-    },
-    {
       "videoId": "NU07TAN2-Co",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -683,17 +694,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/NU07TAN2-Co/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NU07TAN2-Co"
-    },
-    {
-      "videoId": "oXqDllZfe5g",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "published": "2026-12-06T16:13:59+00:00",
-      "source": "a16z",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/oXqDllZfe5g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
       "videoId": "QJq0GJ9Gmmw",
@@ -925,17 +925,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/2mifyGA7JIQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2mifyGA7JIQ"
-    },
-    {
-      "videoId": "VPYhT7UWyzo",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Build a satisfying pie crust simulation with Search 🥧",
-      "published": "2026-11-24T17:03:16+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/VPYhT7UWyzo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VPYhT7UWyzo"
     },
     {
       "videoId": "Ay6JlZM4Qks",
