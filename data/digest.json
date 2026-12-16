@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:20:33.563Z",
+  "generatedAt": "2026-12-16T04:57:10.172Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,204 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "I_NS5anE8qU",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "From Lab to Lens: How Our Teams Built Ray-Ban Meta Audio",
+      "published": "2026-12-16T01:27:40+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/I_NS5anE8qU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I_NS5anE8qU"
+    },
+    {
+      "videoId": "F3rkJMdbvjg",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "Dolly Parton: The most searched country icon | Year in Search",
+      "published": "2026-12-15T21:10:19+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/F3rkJMdbvjg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=F3rkJMdbvjg"
+    },
+    {
+      "videoId": "v7i4x1S1PqQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "published": "2026-12-15T19:30:15+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
+    },
+    {
+      "videoId": "F0Dq9X8X9TY",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Make ChatGPT sound like you",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/F0Dq9X8X9TY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY"
+    },
+    {
+      "videoId": "K2RBo4Sety4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "From notes to polished work with ChatGPT",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/K2RBo4Sety4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4"
+    },
+    {
+      "videoId": "UyZe41IiQzU",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Let ChatGPT take on the work you do often",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/UyZe41IiQzU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU"
+    },
+    {
+      "videoId": "liKb8Gef6F0",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Connect ChatGPT to your work",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
+    },
+    {
+      "videoId": "o4oo7AF8Jzc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Collaborate with your team and ChatGPT",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/o4oo7AF8Jzc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc"
+    },
+    {
+      "videoId": "w0HaRg1LqlA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Get more out of ChatGPT at work",
+      "published": "2026-12-15T18:00:41+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/w0HaRg1LqlA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA"
+    },
+    {
+      "videoId": "Vlt3h-Bj8zo",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Getting started with Tax Checkup in ChatGPT",
+      "published": "2026-12-15T17:16:18+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Vlt3h-Bj8zo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo"
+    },
+    {
+      "videoId": "wSk3_fZnWbw",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
+      "published": "2026-12-15T17:02:59+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/wSk3_fZnWbw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wSk3_fZnWbw"
+    },
+    {
+      "videoId": "FL5Gp-2FZyk",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How a CodeRabbit designer used Codex to ship on day one",
+      "published": "2026-12-15T16:55:52+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/FL5Gp-2FZyk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk"
+    },
+    {
+      "videoId": "lmYbIq5JTno",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Designing a Drone from Scratch with Codex",
+      "published": "2026-12-15T16:43:37+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/lmYbIq5JTno/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno"
+    },
+    {
+      "videoId": "TAf-SamWKWI",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Apple Creator Studio presents Creators Call: New Music Editing Ideas in Logic Pro with Ellie Dixon",
+      "published": "2026-12-15T16:36:57+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/TAf-SamWKWI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=TAf-SamWKWI"
+    },
+    {
+      "videoId": "nzefMHdLqXU",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Apple Creator Studio presents Creators Call: How to Start a New Song in Logic Pro with Ellie Dixon",
+      "published": "2026-12-15T16:36:57+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/nzefMHdLqXU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nzefMHdLqXU"
+    },
+    {
+      "videoId": "_QqU9Z6N7ag",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Apple Creator Studio presents Creators Call: Edit Videos Faster in Final Cut Pro with Samba",
+      "published": "2026-12-15T16:36:56+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/_QqU9Z6N7ag/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_QqU9Z6N7ag"
+    },
+    {
+      "videoId": "kdpmdDd4WlE",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Apple Creator Studio presents Creators Call: Start Your First Video Edit in Final Cut Pro with Samba",
+      "published": "2026-12-15T16:36:56+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/kdpmdDd4WlE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kdpmdDd4WlE"
+    },
+    {
+      "videoId": "xpsprkX3nD8",
+      "leaderId": "satya-nadella",
+      "leaderName": "Satya Nadella",
+      "title": "How does the @premierleague choose its Hall of Famers?",
+      "published": "2026-12-15T15:04:32+00:00",
+      "source": "Microsoft",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/xpsprkX3nD8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xpsprkX3nD8"
+    },
     {
       "videoId": "kqCv05HrLrU",
       "leaderId": "sam-altman",
@@ -124,28 +322,6 @@
       "url": "https://www.youtube.com/watch?v=pv1-9c_n2-M"
     },
     {
-      "videoId": "Z7DGtitGhp4",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
-      "published": "2026-12-14T16:04:39+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Z7DGtitGhp4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4"
-    },
-    {
-      "videoId": "dl9dNV0OlAs",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "LVMH and OpenAI | Bringing AI to every Maison",
-      "published": "2026-12-14T16:01:46+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/dl9dNV0OlAs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
-    },
-    {
       "videoId": "WToXCpxPB9g",
       "leaderId": "sundar-pichai",
       "leaderName": "Sundar Pichai",
@@ -179,17 +355,6 @@
       "url": "https://www.youtube.com/watch?v=6sewricHfnE"
     },
     {
-      "videoId": "jgPRijtENYI",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-6.3 Astra at work",
-      "published": "2026-12-11T22:21:53+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
-    },
-    {
       "videoId": "UieBPQqXqNY",
       "leaderId": "sundar-pichai",
       "leaderName": "Sundar Pichai",
@@ -199,28 +364,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/UieBPQqXqNY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UieBPQqXqNY"
-    },
-    {
-      "videoId": "w8gtRpm40QA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
-      "published": "2026-12-11T21:26:27+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA"
-    },
-    {
-      "videoId": "DGDYHz6j2-8",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Audio and Video Understanding in GPT-6.3 Astra",
-      "published": "2026-12-11T21:07:55+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
     },
     {
       "videoId": "UbFxwXOqi9Y",
@@ -234,59 +377,15 @@
       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
     },
     {
-      "videoId": "i-dwTuumiPA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-6.3 Astra made this entire video",
-      "published": "2026-12-11T19:26:15+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA"
-    },
-    {
-      "videoId": "0WppbTW8nb4",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
-      "published": "2026-12-11T19:22:27+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
-    },
-    {
-      "videoId": "DqJv5m-Tr6s",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Introducing GPT-6.3 Astra",
-      "published": "2026-12-11T18:59:32+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
-    },
-    {
       "videoId": "vwoo2ReWY3U",
       "leaderId": "mark-zuckerberg",
       "leaderName": "Mark Zuckerberg",
-      "title": "1 Fosters and Counting: The Legacy of Simon",
+      "title": "41 Fosters and Counting: The Legacy of Simon",
       "published": "2026-12-11T17:00:32+00:00",
       "source": "Meta",
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/vwoo2ReWY3U/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=vwoo2ReWY3U"
-    },
-    {
-      "videoId": "bh7FcWQdr7A",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Breaking world records with ChatGPT",
-      "published": "2026-12-11T15:14:45+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
     },
     {
       "videoId": "0Vnh9gCKV9o",
@@ -298,17 +397,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/0Vnh9gCKV9o/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=0Vnh9gCKV9o"
-    },
-    {
-      "videoId": "yMjaeaVdmm8",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "You & Dot",
-      "published": "2026-12-10T19:07:27+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8"
     },
     {
       "videoId": "ReU-yZ01OZo",
@@ -353,17 +441,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w"
-    },
-    {
-      "videoId": "2JThQ9PPw7s",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Getting started with ChatGPT Space",
-      "published": "2026-12-10T17:00:02+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/2JThQ9PPw7s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s"
     },
     {
       "videoId": "hIdVlOdnvuE",
@@ -916,17 +993,6 @@
       "url": "https://www.youtube.com/watch?v=WBfAcp5AWbE"
     },
     {
-      "videoId": "Di8ntBu1ouY",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Creativity is a team sport | Walter Isaacson & Kent Walker",
-      "published": "2026-11-19T17:00:31+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Di8ntBu1ouY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Di8ntBu1ouY"
-    },
-    {
       "videoId": "QJ0AfOosQQU",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -991,17 +1057,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/ZR4v1c4CClc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ZR4v1c4CClc"
-    },
-    {
-      "videoId": "Jwp2aZDSVss",
-      "leaderId": "satya-nadella",
-      "leaderName": "Satya Nadella",
-      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
-      "published": "2026-11-17T18:18:58+00:00",
-      "source": "Microsoft",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/Jwp2aZDSVss/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Jwp2aZDSVss"
     },
     {
       "videoId": "GgGKUOqufM8",
@@ -1090,17 +1145,6 @@
       "type": "Speech",
       "thumb": "https://i.ytimg.com/vi/nDBLJ2oj2LI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=nDBLJ2oj2LI"
-    },
-    {
-      "videoId": "NNdJGAuj8HU",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Stories from Our Veterans, with Vic Blends — Belard Ernest",
-      "published": "2026-11-12T00:55:07+00:00",
-      "source": "Meta",
-      "type": "Speech",
-      "thumb": "https://i.ytimg.com/vi/NNdJGAuj8HU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NNdJGAuj8HU"
     },
     {
       "videoId": "3Pdpo0Ps4kI",
