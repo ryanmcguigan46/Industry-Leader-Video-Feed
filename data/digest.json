@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:10:13.106Z",
+  "generatedAt": "2026-12-17T17:06:14.940Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,116 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "1iZjJGRR0RY",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Class Act: Students Show Their Belief in Mr. Enomoto",
+      "published": "2026-12-17T17:00:21+00:00",
+      "source": "Apple",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/1iZjJGRR0RY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1iZjJGRR0RY"
+    },
+    {
+      "videoId": "J1B3DFRpHyU",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Class Act: Students Show Their Belief in Ms. Grace",
+      "published": "2026-12-17T17:00:18+00:00",
+      "source": "Apple",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/J1B3DFRpHyU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=J1B3DFRpHyU"
+    },
+    {
+      "videoId": "DOpkupHn82w",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Class Act: Students Show Their Belief in Ms. Deinhammer",
+      "published": "2026-12-17T17:00:15+00:00",
+      "source": "Apple",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/DOpkupHn82w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DOpkupHn82w"
+    },
+    {
+      "videoId": "6v-wKtTz_FE",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "2026 – Year in Search (Audio Described)",
+      "published": "2026-12-17T15:52:37+00:00",
+      "source": "Google",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/6v-wKtTz_FE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6v-wKtTz_FE"
+    },
+    {
+      "videoId": "EDesX6m673o",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, the mysterious polka-dotted @AnginePoitrine became a top trending rock duo #YearInSearch",
+      "published": "2026-12-17T15:03:09+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/EDesX6m673o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EDesX6m673o"
+    },
+    {
+      "videoId": "OQqZc8jLkHg",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Build it before you build it. ✈️",
+      "published": "2026-12-17T14:00:04+00:00",
+      "source": "NVIDIA",
+      "type": "Interview",
+      "thumb": "https://i.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
+    },
+    {
+      "videoId": "KopRwfR2RJg",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "published": "2026-12-17T11:00:10+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
+    },
+    {
+      "videoId": "orzfno7-BBo",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "published": "2026-12-17T09:09:39+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/orzfno7-BBo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+    },
+    {
+      "videoId": "UOM938uBhm0",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "published": "2026-12-17T04:55:00+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
+    },
+    {
+      "videoId": "7XmtxeF4mck",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "published": "2026-12-16T23:39:22+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
+    },
     {
       "videoId": "80xDmkR7GbA",
       "leaderId": "tim-cook",
@@ -221,39 +331,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
-    },
-    {
-      "videoId": "o4oo7AF8Jzc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Collaborate with your team and ChatGPT",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/o4oo7AF8Jzc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc"
-    },
-    {
-      "videoId": "w0HaRg1LqlA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Get more out of ChatGPT at work",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/w0HaRg1LqlA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA"
-    },
-    {
-      "videoId": "Vlt3h-Bj8zo",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Getting started with Tax Checkup in ChatGPT",
-      "published": "2026-12-15T17:16:18+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/Vlt3h-Bj8zo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo"
     },
     {
       "videoId": "TAf-SamWKWI",
@@ -641,39 +718,6 @@
       "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8"
     },
     {
-      "videoId": "qZKrIWPAMtc",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
-      "published": "2026-12-07T21:46:45+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/qZKrIWPAMtc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc"
-    },
-    {
-      "videoId": "L3HA-SeP1wo",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Sam Altman.",
-      "published": "2026-12-07T20:03:14+00:00",
-      "source": "a16z",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/L3HA-SeP1wo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=L3HA-SeP1wo"
-    },
-    {
-      "videoId": "4LVEgiv-SjE",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "22 questions with the person behind the 🤗",
-      "published": "2026-12-07T17:24:37+00:00",
-      "source": "NVIDIA",
-      "type": "Interview",
-      "thumb": "https://i.ytimg.com/vi/4LVEgiv-SjE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE"
-    },
-    {
       "videoId": "Jq9D97LSjQg",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -872,17 +916,6 @@
       "url": "https://www.youtube.com/watch?v=_Bap4F2gaUk"
     },
     {
-      "videoId": "8AHYLrvxuSw",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Fifty years, zero skips 🎶",
-      "published": "2026-11-26T03:00:17+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/8AHYLrvxuSw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8AHYLrvxuSw"
-    },
-    {
       "videoId": "K87v25BtHw4",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -892,17 +925,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=K87v25BtHw4"
-    },
-    {
-      "videoId": "oAruxERyZOc",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Good food. Great friends  🍽️",
-      "published": "2026-11-25T16:59:54+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/oAruxERyZOc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oAruxERyZOc"
     },
     {
       "videoId": "FL58BOWs0Ig",
@@ -1158,17 +1180,6 @@
       "url": "https://www.youtube.com/watch?v=YaPx9scLwfk"
     },
     {
-      "videoId": "miUjxZ2ASRs",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "Apple Pay: The fast, easy, and secure way to pay.",
-      "published": "2026-11-09T17:25:01+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=miUjxZ2ASRs"
-    },
-    {
       "videoId": "8ySMdUIF3cY",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1200,17 +1211,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/NcROXiN_cdE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NcROXiN_cdE"
-    },
-    {
-      "videoId": "1JiNcQ-BbFc",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "Apple Card: Apply and use in minutes",
-      "published": "2026-11-06T16:57:30+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/1JiNcQ-BbFc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1JiNcQ-BbFc"
     },
     {
       "videoId": "3NyyOZQzy_E",
