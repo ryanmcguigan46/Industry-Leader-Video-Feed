@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:06:14.940Z",
+  "generatedAt": "2026-12-18T16:37:56.272Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,160 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "WRarB-E3Yyw",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Meet Live Video in ChatGPT Voice",
+      "published": "2026-12-18T16:24:12+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+    },
+    {
+      "videoId": "gTyzGrtjL8Y",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-Live 1.2 is here",
+      "published": "2026-12-18T16:24:05+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+    },
+    {
+      "videoId": "Ot1dzVRdrNA",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Happy holidays from all of us at NVIDIA.",
+      "published": "2026-12-18T15:08:00+00:00",
+      "source": "NVIDIA",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Ot1dzVRdrNA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA"
+    },
+    {
+      "videoId": "c0lNaI0BaUM",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Access your dot on Apple Watch",
+      "published": "2026-12-18T02:54:31+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
+    },
+    {
+      "videoId": "bu_S9DR5cjs",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What’s new for ChatGPT plugin developers",
+      "published": "2026-12-18T01:18:17+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs"
+    },
+    {
+      "videoId": "G0-g_luTZMc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Keep the day moving | with ChatGPT",
+      "published": "2026-12-17T22:32:30+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
+    },
+    {
+      "videoId": "ag_WUtb08j8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Make a thought a thing | with ChatGPT",
+      "published": "2026-12-17T22:32:30+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
+    },
+    {
+      "videoId": "vLfgtS5Kr7U",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+      "published": "2026-12-17T22:32:30+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U"
+    },
+    {
+      "videoId": "ATvEGA9jpeM",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Calling your dot from Apple CarPlay",
+      "published": "2026-12-17T20:13:07+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
+    },
+    {
+      "videoId": "MsmzgBwz2vM",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "Doomsday is upon us ⏳",
+      "published": "2026-12-17T20:06:32+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/MsmzgBwz2vM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MsmzgBwz2vM"
+    },
+    {
+      "videoId": "jzhCB16110I",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Tesla Arcade controller on your phone 🕹️",
+      "published": "2026-12-17T19:00:32+00:00",
+      "source": "Tesla",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/jzhCB16110I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jzhCB16110I"
+    },
+    {
+      "videoId": "XjNbzqvdnaM",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "A Veteran & His Therapy Dogs’ Global Mission",
+      "published": "2026-12-17T18:10:13+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/XjNbzqvdnaM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=XjNbzqvdnaM"
+    },
+    {
+      "videoId": "OdtnEOckO10",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "published": "2026-12-17T18:00:11+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
+    },
+    {
+      "videoId": "yIW01ViuCm4",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, @marvel fans made Avengers: Doomsday a top trending movie #YearInSearch",
+      "published": "2026-12-17T17:31:59+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/yIW01ViuCm4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yIW01ViuCm4"
+    },
     {
       "videoId": "1iZjJGRR0RY",
       "leaderId": "tim-cook",
@@ -212,50 +366,6 @@
       "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU"
     },
     {
-      "videoId": "8wvDmeVVdVY",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-      "published": "2026-12-16T09:30:27+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/8wvDmeVVdVY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY"
-    },
-    {
-      "videoId": "AcJdHN6pkE8",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-      "published": "2026-12-16T09:30:25+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/AcJdHN6pkE8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8"
-    },
-    {
-      "videoId": "M3dDhUOHmF4",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-      "published": "2026-12-16T09:30:11+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
-    },
-    {
-      "videoId": "JGBJpRMZ7iQ",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "published": "2026-12-16T09:30:10+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
-    },
-    {
       "videoId": "I_NS5anE8qU",
       "leaderId": "mark-zuckerberg",
       "leaderName": "Mark Zuckerberg",
@@ -276,61 +386,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/F3rkJMdbvjg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F3rkJMdbvjg"
-    },
-    {
-      "videoId": "v7i4x1S1PqQ",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
-      "published": "2026-12-15T19:30:15+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
-    },
-    {
-      "videoId": "F0Dq9X8X9TY",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Make ChatGPT sound like you",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/F0Dq9X8X9TY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY"
-    },
-    {
-      "videoId": "K2RBo4Sety4",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "From notes to polished work with ChatGPT",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/K2RBo4Sety4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4"
-    },
-    {
-      "videoId": "UyZe41IiQzU",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Let ChatGPT take on the work you do often",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/UyZe41IiQzU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU"
-    },
-    {
-      "videoId": "liKb8Gef6F0",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Connect ChatGPT to your work",
-      "published": "2026-12-15T18:00:41+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
     },
     {
       "videoId": "TAf-SamWKWI",
@@ -707,17 +762,6 @@
       "url": "https://www.youtube.com/watch?v=QBOMbphmJQI"
     },
     {
-      "videoId": "Jc46W--7qZ8",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Securing AI Agents With Open Models and Real-Time Controls",
-      "published": "2026-12-07T22:57:00+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/Jc46W--7qZ8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8"
-    },
-    {
       "videoId": "Jq9D97LSjQg",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -795,17 +839,6 @@
       "url": "https://www.youtube.com/watch?v=HuN0vGI3xok"
     },
     {
-      "videoId": "LT1VOFzSLxo",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
-      "published": "2026-12-03T20:00:21+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/LT1VOFzSLxo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=LT1VOFzSLxo"
-    },
-    {
       "videoId": "78uR65ljtUU",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -826,17 +859,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=B8vBySs1oqg"
-    },
-    {
-      "videoId": "0zDPquLAT2I",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "Holiday cheer has reached the search bar ✨",
-      "published": "2026-12-01T22:55:59+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/0zDPquLAT2I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0zDPquLAT2I"
     },
     {
       "videoId": "jewqCAjWsPY",
@@ -1147,17 +1169,6 @@
       "url": "https://www.youtube.com/watch?v=-lCz0NOIZ5Y"
     },
     {
-      "videoId": "nDBLJ2oj2LI",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Stories from Our Veterans, with Vic Blends — Sam Meyer",
-      "published": "2026-11-12T00:55:30+00:00",
-      "source": "Meta",
-      "type": "Speech",
-      "thumb": "https://i.ytimg.com/vi/nDBLJ2oj2LI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nDBLJ2oj2LI"
-    },
-    {
       "videoId": "3Pdpo0Ps4kI",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1222,17 +1233,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/3NyyOZQzy_E/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3NyyOZQzy_E"
-    },
-    {
-      "videoId": "23hF7xwWauE",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "POV you’re a flying car",
-      "published": "2026-11-03T17:51:47+00:00",
-      "source": "Tesla",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/23hF7xwWauE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=23hF7xwWauE"
     }
   ],
   "warnings": [
