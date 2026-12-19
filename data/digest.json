@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:37:56.272Z",
+  "generatedAt": "2026-12-19T15:42:45.154Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,160 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "ySV9CaDPTak",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Starship - Don't Panic",
+      "published": "2026-12-19T15:01:17+00:00",
+      "source": "SpaceX",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/ySV9CaDPTak/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
+    },
+    {
+      "videoId": "EwzbLgHGjj8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What would you build inside ChatGPT in one day?",
+      "published": "2026-12-19T15:00:35+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8"
+    },
+    {
+      "videoId": "IQe1htLUWik",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, “Choosin’ Texas” by @ellalangleymusic became a top trending song #YearInSearch",
+      "published": "2026-12-19T00:03:53+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/IQe1htLUWik/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IQe1htLUWik"
+    },
+    {
+      "videoId": "2Lx_Bgd7ILo",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "published": "2026-12-18T23:37:19+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
+    },
+    {
+      "videoId": "JFnMMPCUyw8",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, the @ValkyriesWNBA made history as champions and a top trending @WNBA team 🏆 #YearInSearch",
+      "published": "2026-12-18T20:06:25+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/JFnMMPCUyw8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JFnMMPCUyw8"
+    },
+    {
+      "videoId": "dsZYoxcd_zQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "published": "2026-12-18T19:52:10+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/dsZYoxcd_zQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ"
+    },
+    {
+      "videoId": "5QSvEFeWSXc",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "published": "2026-12-18T19:50:56+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
+    },
+    {
+      "videoId": "QPYTYjiotXQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "published": "2026-12-18T19:00:27+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ"
+    },
+    {
+      "videoId": "pRSb3KPuIeI",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "Meta Tech Summit 2026",
+      "published": "2026-12-18T18:16:17+00:00",
+      "source": "Meta",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/pRSb3KPuIeI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pRSb3KPuIeI"
+    },
+    {
+      "videoId": "-R7LTOhCTrg",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "published": "2026-12-18T18:00:34+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
+    },
+    {
+      "videoId": "qrkDrOyFRk4",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, @BTS reunited and became a top trending comeback #YearInSearch",
+      "published": "2026-12-18T17:59:15+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/qrkDrOyFRk4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qrkDrOyFRk4"
+    },
+    {
+      "videoId": "9n2GZ1uDCSE",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Snow day errday",
+      "published": "2026-12-18T17:51:02+00:00",
+      "source": "Tesla",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/9n2GZ1uDCSE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9n2GZ1uDCSE"
+    },
+    {
+      "videoId": "4IkI4mp-L5I",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "Reel of the Week | A Gingerbread House Masterpiece",
+      "published": "2026-12-18T17:26:42+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/4IkI4mp-L5I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4IkI4mp-L5I"
+    },
+    {
+      "videoId": "3ZQbp3FMCyA",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "ChatGPT for Marketing | Market beyond your means",
+      "published": "2026-12-18T17:11:39+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
+    },
     {
       "videoId": "WRarB-E3Yyw",
       "leaderId": "sam-altman",
@@ -179,17 +333,6 @@
       "url": "https://www.youtube.com/watch?v=XjNbzqvdnaM"
     },
     {
-      "videoId": "OdtnEOckO10",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-      "published": "2026-12-17T18:00:11+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
-    },
-    {
       "videoId": "yIW01ViuCm4",
       "leaderId": "sundar-pichai",
       "leaderName": "Sundar Pichai",
@@ -278,39 +421,6 @@
       "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
     },
     {
-      "videoId": "orzfno7-BBo",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
-      "published": "2026-12-17T09:09:39+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/orzfno7-BBo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
-    },
-    {
-      "videoId": "UOM938uBhm0",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "published": "2026-12-17T04:55:00+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
-    },
-    {
-      "videoId": "7XmtxeF4mck",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Messi asks ChatGPT to plan a family vacation",
-      "published": "2026-12-16T23:39:22+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
-    },
-    {
       "videoId": "80xDmkR7GbA",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -331,39 +441,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/mBQf3uEftcY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mBQf3uEftcY"
-    },
-    {
-      "videoId": "qGPcbMvx6ew",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Brex is testing OpenAI Daybreak for security reviews",
-      "published": "2026-12-16T16:38:28+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/qGPcbMvx6ew/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qGPcbMvx6ew"
-    },
-    {
-      "videoId": "QVjQIHkpx1I",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
-      "published": "2026-12-16T16:37:59+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/QVjQIHkpx1I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I"
-    },
-    {
-      "videoId": "dh-zHx-YEYU",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-      "published": "2026-12-16T09:30:28+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/dh-zHx-YEYU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU"
     },
     {
       "videoId": "I_NS5anE8qU",
@@ -608,17 +685,6 @@
       "url": "https://www.youtube.com/watch?v=hIdVlOdnvuE"
     },
     {
-      "videoId": "3yZ9dgIt_2M",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "In 2026, Sooryavanshi’s swing made him a top trending athlete 🏏 #YearInSearch",
-      "published": "2026-12-10T13:00:14+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/3yZ9dgIt_2M/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3yZ9dgIt_2M"
-    },
-    {
       "videoId": "zWJG0_u9ClU",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
@@ -718,17 +784,6 @@
       "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
     },
     {
-      "videoId": "iBSXzLx78f4",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "2026 — Year in Search",
-      "published": "2026-12-09T14:39:07+00:00",
-      "source": "Google",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/iBSXzLx78f4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iBSXzLx78f4"
-    },
-    {
       "videoId": "rlro5E4qhkw",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
@@ -804,17 +859,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/aPfqZtT6OSc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=aPfqZtT6OSc"
-    },
-    {
-      "videoId": "JCR6OzPjFsI",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "POV: You’re spending the holidays in a haunted castle 🕯️",
-      "published": "2026-12-04T16:59:43+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/JCR6OzPjFsI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JCR6OzPjFsI"
     },
     {
       "videoId": "Efe2pHyF1Os",
@@ -1125,17 +1169,6 @@
       "url": "https://www.youtube.com/watch?v=vFLpMFWjEz8"
     },
     {
-      "videoId": "IybC6q43-cY",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Every Mile Has a Purpose: Mina Guli’s Mission to Save Water",
-      "published": "2026-11-13T17:08:52+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/IybC6q43-cY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=IybC6q43-cY"
-    },
-    {
       "videoId": "ri8_DNt5HY0",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1156,17 +1189,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM"
-    },
-    {
-      "videoId": "-lCz0NOIZ5Y",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Stories from Our Veterans, with Vic Blends — Aaron Cornelius",
-      "published": "2026-11-12T00:57:25+00:00",
-      "source": "Meta",
-      "type": "Speech",
-      "thumb": "https://i.ytimg.com/vi/-lCz0NOIZ5Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-lCz0NOIZ5Y"
     },
     {
       "videoId": "3Pdpo0Ps4kI",
@@ -1222,17 +1244,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/NcROXiN_cdE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NcROXiN_cdE"
-    },
-    {
-      "videoId": "3NyyOZQzy_E",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Flight POV | Roadster",
-      "published": "2026-11-03T22:59:30+00:00",
-      "source": "Tesla",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/3NyyOZQzy_E/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3NyyOZQzy_E"
     }
   ],
   "warnings": [
