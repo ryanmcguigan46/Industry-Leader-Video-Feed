@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:42:45.154Z",
+  "generatedAt": "2026-12-20T15:57:53.382Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "rULRmRt6UT0",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "GPT-6.3 Astra for Developers",
+      "published": "2026-12-19T17:04:35+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
+    },
     {
       "videoId": "ySV9CaDPTak",
       "leaderId": "elon-musk",
@@ -287,17 +298,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U"
-    },
-    {
-      "videoId": "ATvEGA9jpeM",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Calling your dot from Apple CarPlay",
-      "published": "2026-12-17T20:13:07+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
     },
     {
       "videoId": "MsmzgBwz2vM",
