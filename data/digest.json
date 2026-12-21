@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:57:53.382Z",
+  "generatedAt": "2026-12-21T20:04:57.732Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,83 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "Q1ZCj4CJ8-o",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "published": "2026-12-21T19:00:34+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
+    },
+    {
+      "videoId": "xEXg5UPsouw",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "published": "2026-12-21T17:25:22+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
+    },
+    {
+      "videoId": "AwwKGL3GUHw",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, after 13 years of waiting, GTA VI logged in as a top trending game 🌴 #YearInSearch",
+      "published": "2026-12-21T17:02:01+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/AwwKGL3GUHw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AwwKGL3GUHw"
+    },
+    {
+      "videoId": "Fe1KhJWR-UI",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "The future of game development",
+      "published": "2026-12-21T14:12:43+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI"
+    },
+    {
+      "videoId": "X4SyCMN4P8Y",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "How physicists are using GPT-Ada",
+      "published": "2026-12-21T14:12:19+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y"
+    },
+    {
+      "videoId": "k6k-l4MAPCg",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Introducing OpenAI Voyager",
+      "published": "2026-12-21T14:10:11+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg"
+    },
+    {
+      "videoId": "OA4coY6IbQ4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Introducing Skydive",
+      "published": "2026-12-20T19:55:19+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4"
+    },
     {
       "videoId": "rULRmRt6UT0",
       "leaderId": "sam-altman",
@@ -223,17 +300,6 @@
       "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
     },
     {
-      "videoId": "gTyzGrtjL8Y",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-Live 1.2 is here",
-      "published": "2026-12-18T16:24:05+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
-    },
-    {
       "videoId": "Ot1dzVRdrNA",
       "leaderId": "jensen-huang",
       "leaderName": "Jensen Huang",
@@ -243,61 +309,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/Ot1dzVRdrNA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA"
-    },
-    {
-      "videoId": "c0lNaI0BaUM",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Access your dot on Apple Watch",
-      "published": "2026-12-18T02:54:31+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
-    },
-    {
-      "videoId": "bu_S9DR5cjs",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "What’s new for ChatGPT plugin developers",
-      "published": "2026-12-18T01:18:17+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs"
-    },
-    {
-      "videoId": "G0-g_luTZMc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Keep the day moving | with ChatGPT",
-      "published": "2026-12-17T22:32:30+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
-    },
-    {
-      "videoId": "ag_WUtb08j8",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Make a thought a thing | with ChatGPT",
-      "published": "2026-12-17T22:32:30+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
-    },
-    {
-      "videoId": "vLfgtS5Kr7U",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-      "published": "2026-12-17T22:32:30+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U"
     },
     {
       "videoId": "MsmzgBwz2vM",
@@ -652,17 +663,6 @@
       "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
     },
     {
-      "videoId": "_N3GdJBAh3E",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "What does it take to star in Year in Search? 🤔",
-      "published": "2026-12-10T17:19:35+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/_N3GdJBAh3E/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_N3GdJBAh3E"
-    },
-    {
       "videoId": "6DPaNzHxq-w",
       "leaderId": "tim-cook",
       "leaderName": "Tim Cook",
@@ -738,17 +738,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/wPoXRWqbUe4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4"
-    },
-    {
-      "videoId": "AMTfk4nUYsg",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Work like hell.",
-      "published": "2026-12-09T17:00:17+00:00",
-      "source": "a16z",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/AMTfk4nUYsg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=AMTfk4nUYsg"
     },
     {
       "videoId": "1gU7bYJtAag",
@@ -1233,17 +1222,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/FP25dmOnKb8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FP25dmOnKb8"
-    },
-    {
-      "videoId": "NcROXiN_cdE",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Tesla Cybertruck Unveil",
-      "published": "2026-11-06T19:52:58+00:00",
-      "source": "Tesla",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/NcROXiN_cdE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NcROXiN_cdE"
     }
   ],
   "warnings": [
