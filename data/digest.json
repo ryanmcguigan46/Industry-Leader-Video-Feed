@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:04:57.732Z",
+  "generatedAt": "2026-12-22T17:51:45.246Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,39 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "EQEBqyOA488",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "How an Accessibility Expert Uses Meta’s AI Glasses",
+      "published": "2026-12-22T17:25:20+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/EQEBqyOA488/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EQEBqyOA488"
+    },
+    {
+      "videoId": "1d1jVHOBHzQ",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, Alysa Liu rewrote the rules and became a top trending figure skater ⛸️ #YearInSearch",
+      "published": "2026-12-22T17:08:42+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/1d1jVHOBHzQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1d1jVHOBHzQ"
+    },
+    {
+      "videoId": "ubTQ1TSgPDU",
+      "leaderId": "sundar-pichai",
+      "leaderName": "Sundar Pichai",
+      "title": "In 2026, @Shakira shook the Search bar and became a top trending musician 💃 #YearInSearch",
+      "published": "2026-12-21T20:14:16+00:00",
+      "source": "Google",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/ubTQ1TSgPDU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ubTQ1TSgPDU"
+    },
     {
       "videoId": "Q1ZCj4CJ8-o",
       "leaderId": "sam-altman",
@@ -171,7 +204,7 @@
       "videoId": "2Lx_Bgd7ILo",
       "leaderId": "sam-altman",
       "leaderName": "Sam Altman",
-      "title": "What’s new with GPT-6.3 Astra?",
+      "title": "GPT-6.3 Astra explained for beginners",
       "published": "2026-12-18T23:37:19+00:00",
       "source": "OpenAI",
       "type": "Press",
@@ -564,17 +597,6 @@
       "url": "https://www.youtube.com/watch?v=pv1-9c_n2-M"
     },
     {
-      "videoId": "WToXCpxPB9g",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "The questions the world asked and the moments that shaped the year. #YearInSearch",
-      "published": "2026-12-12T14:00:16+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/WToXCpxPB9g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WToXCpxPB9g"
-    },
-    {
       "videoId": "BFF6z6n0skU",
       "leaderId": "satya-nadella",
       "leaderName": "Satya Nadella",
@@ -595,17 +617,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/6sewricHfnE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6sewricHfnE"
-    },
-    {
-      "videoId": "UieBPQqXqNY",
-      "leaderId": "sundar-pichai",
-      "leaderName": "Sundar Pichai",
-      "title": "In 2026, Alex Honnold’s 101-story free solo became a top trending climb 🧗 #YearInSearch",
-      "published": "2026-12-11T22:16:26+00:00",
-      "source": "Google",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/UieBPQqXqNY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UieBPQqXqNY"
     },
     {
       "videoId": "UbFxwXOqi9Y",
@@ -1147,17 +1158,6 @@
       "url": "https://www.youtube.com/watch?v=tEXlSuqhk3w"
     },
     {
-      "videoId": "vFLpMFWjEz8",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "Meet the people of Richland Parish, Louisiana",
-      "published": "2026-11-13T20:09:57+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/vFLpMFWjEz8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vFLpMFWjEz8"
-    },
-    {
       "videoId": "ri8_DNt5HY0",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1200,28 +1200,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YaPx9scLwfk"
-    },
-    {
-      "videoId": "8ySMdUIF3cY",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Starship - Go For Orbit",
-      "published": "2026-11-07T15:00:36+00:00",
-      "source": "SpaceX",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/8ySMdUIF3cY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8ySMdUIF3cY"
-    },
-    {
-      "videoId": "FP25dmOnKb8",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Tesla Argentina Launch",
-      "published": "2026-11-06T22:21:15+00:00",
-      "source": "Tesla",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/FP25dmOnKb8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FP25dmOnKb8"
     }
   ],
   "warnings": [
