@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:51:45.246Z",
+  "generatedAt": "2026-12-23T17:45:39.517Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,50 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "Ja10jidCRf8",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Create live music videos with Skydive",
+      "published": "2026-12-22T21:00:18+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+    },
+    {
+      "videoId": "LTjFyjJPhA0",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "published": "2026-12-22T19:48:07+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0"
+    },
+    {
+      "videoId": "3Zat8CbqKqw",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What's new in ChatGPT for Financial Services",
+      "published": "2026-12-22T19:47:14+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
+    },
+    {
+      "videoId": "XBz1yGo2NH4",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What happens when writing code gets easy?",
+      "published": "2026-12-22T19:00:30+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4"
+    },
     {
       "videoId": "EQEBqyOA488",
       "leaderId": "mark-zuckerberg",
@@ -245,17 +289,6 @@
       "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
     },
     {
-      "videoId": "QPYTYjiotXQ",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-      "published": "2026-12-18T19:00:27+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ"
-    },
-    {
       "videoId": "pRSb3KPuIeI",
       "leaderId": "mark-zuckerberg",
       "leaderName": "Mark Zuckerberg",
@@ -265,17 +298,6 @@
       "type": "Keynote",
       "thumb": "https://i.ytimg.com/vi/pRSb3KPuIeI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pRSb3KPuIeI"
-    },
-    {
-      "videoId": "-R7LTOhCTrg",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "How GPT-6.3 Astra catches bugs across files",
-      "published": "2026-12-18T18:00:34+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
     },
     {
       "videoId": "qrkDrOyFRk4",
@@ -309,28 +331,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/4IkI4mp-L5I/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4IkI4mp-L5I"
-    },
-    {
-      "videoId": "3ZQbp3FMCyA",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "ChatGPT for Marketing | Market beyond your means",
-      "published": "2026-12-18T17:11:39+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
-    },
-    {
-      "videoId": "WRarB-E3Yyw",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Meet Live Video in ChatGPT Voice",
-      "published": "2026-12-18T16:24:12+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
     },
     {
       "videoId": "Ot1dzVRdrNA",
