@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:45:39.517Z",
+  "generatedAt": "2026-12-24T17:34:20.130Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,50 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "0R96QvzoPfI",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "published": "2026-12-24T17:00:02+00:00",
+      "source": "OpenAI",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
+    },
+    {
+      "videoId": "wEkJ3qe5adM",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Holiday Fireplace with dots",
+      "published": "2026-12-23T20:25:21+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
+    },
+    {
+      "videoId": "zwGcaC55E8g",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "How One Facebook Post Inspired A Thousand Acts of Kindness",
+      "published": "2026-12-23T20:00:26+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/zwGcaC55E8g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zwGcaC55E8g"
+    },
+    {
+      "videoId": "HW7Z91FmVYU",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "published": "2026-12-23T19:01:17+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/HW7Z91FmVYU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
+    },
     {
       "videoId": "Ja10jidCRf8",
       "leaderId": "sam-altman",
@@ -245,17 +289,6 @@
       "url": "https://www.youtube.com/watch?v=IQe1htLUWik"
     },
     {
-      "videoId": "2Lx_Bgd7ILo",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "GPT-6.3 Astra explained for beginners",
-      "published": "2026-12-18T23:37:19+00:00",
-      "source": "OpenAI",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
-    },
-    {
       "videoId": "JFnMMPCUyw8",
       "leaderId": "sundar-pichai",
       "leaderName": "Sundar Pichai",
@@ -265,28 +298,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/JFnMMPCUyw8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JFnMMPCUyw8"
-    },
-    {
-      "videoId": "dsZYoxcd_zQ",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Lay down your own greatest hits with ChatGPT Voice.",
-      "published": "2026-12-18T19:52:10+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/dsZYoxcd_zQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ"
-    },
-    {
-      "videoId": "5QSvEFeWSXc",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "Plan your next group trip with ChatGPT Sites",
-      "published": "2026-12-18T19:50:56+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
     },
     {
       "videoId": "pRSb3KPuIeI",
@@ -1145,17 +1156,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/GgGKUOqufM8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=GgGKUOqufM8"
-    },
-    {
-      "videoId": "tEXlSuqhk3w",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "America's Workforce Academy: Dina Powell McCormick and Mike Rowe",
-      "published": "2026-11-16T23:25:01+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/tEXlSuqhk3w/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tEXlSuqhk3w"
     },
     {
       "videoId": "ri8_DNt5HY0",
