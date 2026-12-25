@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:34:20.130Z",
+  "generatedAt": "2026-12-25T17:30:21.382Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "kybYw02Ik8o",
+      "leaderId": "tim-cook",
+      "leaderName": "Tim Cook",
+      "title": "Apple Watch Series 12: Keep your fitness goals going",
+      "published": "2026-12-24T18:00:17+00:00",
+      "source": "Apple",
+      "type": "Press",
+      "thumb": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kybYw02Ik8o"
+    },
     {
       "videoId": "0R96QvzoPfI",
       "leaderId": "sam-altman",
@@ -1189,17 +1200,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/3Pdpo0Ps4kI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3Pdpo0Ps4kI"
-    },
-    {
-      "videoId": "YaPx9scLwfk",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "Created live on Mac: “Surrender” by Labrinth",
-      "published": "2026-11-10T22:15:59+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YaPx9scLwfk"
     }
   ],
   "warnings": [
