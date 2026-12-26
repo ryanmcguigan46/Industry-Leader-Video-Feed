@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:30:21.382Z",
+  "generatedAt": "2026-12-26T16:46:42.989Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -1189,17 +1189,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM"
-    },
-    {
-      "videoId": "3Pdpo0Ps4kI",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Bringing Megapack Online Faster",
-      "published": "2026-11-11T03:45:49+00:00",
-      "source": "Tesla",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/3Pdpo0Ps4kI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3Pdpo0Ps4kI"
     }
   ],
   "warnings": [
