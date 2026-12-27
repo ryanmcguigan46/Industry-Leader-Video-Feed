@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:46:42.989Z",
+  "generatedAt": "2026-12-27T17:16:41.466Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "5HyvZKAZHgE",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "Reel of the Week | The Making of Jingle Bells",
+      "published": "2026-12-27T01:11:00+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/5HyvZKAZHgE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5HyvZKAZHgE"
+    },
     {
       "videoId": "kybYw02Ik8o",
       "leaderId": "tim-cook",
@@ -1158,17 +1169,6 @@
       "url": "https://www.youtube.com/watch?v=ZR4v1c4CClc"
     },
     {
-      "videoId": "GgGKUOqufM8",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "America's Workforce Academy: An Opportunity for Everyone",
-      "published": "2026-11-16T23:26:07+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/GgGKUOqufM8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=GgGKUOqufM8"
-    },
-    {
       "videoId": "ri8_DNt5HY0",
       "leaderId": "elon-musk",
       "leaderName": "Elon Musk",
@@ -1178,17 +1178,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/ri8_DNt5HY0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ri8_DNt5HY0"
-    },
-    {
-      "videoId": "Sp54mxnWjUM",
-      "leaderId": "tim-cook",
-      "leaderName": "Tim Cook",
-      "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
-      "published": "2026-11-12T08:00:35+00:00",
-      "source": "Apple",
-      "type": "Press",
-      "thumb": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Sp54mxnWjUM"
     }
   ],
   "warnings": [
