@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:16:41.466Z",
+  "generatedAt": "2026-12-28T21:22:55.536Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -1167,17 +1167,6 @@
       "type": "Press",
       "thumb": "https://i.ytimg.com/vi/ZR4v1c4CClc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ZR4v1c4CClc"
-    },
-    {
-      "videoId": "ri8_DNt5HY0",
-      "leaderId": "elon-musk",
-      "leaderName": "Elon Musk",
-      "title": "Cybertruck RC Racer",
-      "published": "2026-11-12T20:14:06+00:00",
-      "source": "Tesla",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/ri8_DNt5HY0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ri8_DNt5HY0"
     }
   ],
   "warnings": [
