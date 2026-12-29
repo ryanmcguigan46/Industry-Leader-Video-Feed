@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:22:55.536Z",
+  "generatedAt": "2026-12-29T18:34:29.694Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "0dLbvA8NW2I",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "How To Cool A Data Center",
+      "published": "2026-12-29T17:00:19+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/0dLbvA8NW2I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0dLbvA8NW2I"
+    },
     {
       "videoId": "5HyvZKAZHgE",
       "leaderId": "mark-zuckerberg",
@@ -1112,17 +1123,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/QJ0AfOosQQU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QJ0AfOosQQU"
-    },
-    {
-      "videoId": "WtgpKNds5To",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "What If Your Brain Could Type For You?",
-      "published": "2026-11-18T17:26:39+00:00",
-      "source": "Meta",
-      "type": "Speech",
-      "thumb": "https://i.ytimg.com/vi/WtgpKNds5To/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WtgpKNds5To"
     },
     {
       "videoId": "Hz64WOtsT4Y",
