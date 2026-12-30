@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:34:29.694Z",
+  "generatedAt": "2026-12-30T23:13:29.831Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,39 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "jL8TOX4IxLQ",
+      "leaderId": "sam-altman",
+      "leaderName": "Sam Altman",
+      "title": "Preview iOS apps in Codex Cloud",
+      "published": "2026-12-30T22:48:47+00:00",
+      "source": "OpenAI",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+    },
+    {
+      "videoId": "ctSHsEoSdTc",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "Las Vegas, we’ll see you soon. 👀",
+      "published": "2026-12-30T17:24:21+00:00",
+      "source": "NVIDIA",
+      "type": "Keynote",
+      "thumb": "https://i.ytimg.com/vi/ctSHsEoSdTc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc"
+    },
+    {
+      "videoId": "sdt2k-hHrSE",
+      "leaderId": "jensen-huang",
+      "leaderName": "Jensen Huang",
+      "title": "10 questions with someone who sees Earth a little differently. 🛰️",
+      "published": "2026-12-29T19:32:04+00:00",
+      "source": "NVIDIA",
+      "type": "Interview",
+      "thumb": "https://i.ytimg.com/vi/sdt2k-hHrSE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE"
+    },
     {
       "videoId": "0dLbvA8NW2I",
       "leaderId": "mark-zuckerberg",
@@ -298,17 +331,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/ySV9CaDPTak/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
-    },
-    {
-      "videoId": "EwzbLgHGjj8",
-      "leaderId": "sam-altman",
-      "leaderName": "Sam Altman",
-      "title": "What would you build inside ChatGPT in one day?",
-      "published": "2026-12-19T15:00:35+00:00",
-      "source": "OpenAI",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8"
     },
     {
       "videoId": "IQe1htLUWik",
@@ -837,28 +859,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/rlro5E4qhkw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=rlro5E4qhkw"
-    },
-    {
-      "videoId": "3GC2Km67WVk",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
-      "published": "2026-12-08T01:51:13+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/3GC2Km67WVk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk"
-    },
-    {
-      "videoId": "QBOMbphmJQI",
-      "leaderId": "jensen-huang",
-      "leaderName": "Jensen Huang",
-      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
-      "published": "2026-12-08T00:14:47+00:00",
-      "source": "NVIDIA",
-      "type": "Keynote",
-      "thumb": "https://i.ytimg.com/vi/QBOMbphmJQI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI"
     },
     {
       "videoId": "Jq9D97LSjQg",
