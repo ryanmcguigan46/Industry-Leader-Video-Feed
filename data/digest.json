@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:13:29.831Z",
+  "generatedAt": "2026-12-31T18:27:44.185Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,17 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "QdqXwaX1sqg",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Optimus Gen 3 | Tesla",
+      "published": "2026-12-31T18:16:06+00:00",
+      "source": "Tesla",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/QdqXwaX1sqg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+    },
     {
       "videoId": "jL8TOX4IxLQ",
       "leaderId": "sam-altman",
