@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:27:44.185Z",
+  "generatedAt": "2027-01-01T18:45:11.427Z",
   "lookbackDays": 45,
   "leaders": [
     {
@@ -46,6 +46,39 @@
     }
   ],
   "videos": [
+    {
+      "videoId": "ZTHUIs0sGjI",
+      "leaderId": "mark-zuckerberg",
+      "leaderName": "Mark Zuckerberg",
+      "title": "Reel of the Week | Making Music While Pedaling",
+      "published": "2027-01-01T17:00:17+00:00",
+      "source": "Meta",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/ZTHUIs0sGjI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ZTHUIs0sGjI"
+    },
+    {
+      "videoId": "vJE5E90adWM",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Optimus plays soccer",
+      "published": "2026-12-31T20:58:55+00:00",
+      "source": "Tesla",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/vJE5E90adWM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vJE5E90adWM"
+    },
+    {
+      "videoId": "KdCq9suNQmk",
+      "leaderId": "elon-musk",
+      "leaderName": "Elon Musk",
+      "title": "Optimus Soccer Match",
+      "published": "2026-12-31T19:45:00+00:00",
+      "source": "Tesla",
+      "type": "Talk",
+      "thumb": "https://i.ytimg.com/vi/KdCq9suNQmk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KdCq9suNQmk"
+    },
     {
       "videoId": "QdqXwaX1sqg",
       "leaderId": "elon-musk",
@@ -1112,17 +1145,6 @@
       "type": "Talk",
       "thumb": "https://i.ytimg.com/vi/spOp_5_C5SQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=spOp_5_C5SQ"
-    },
-    {
-      "videoId": "WBfAcp5AWbE",
-      "leaderId": "mark-zuckerberg",
-      "leaderName": "Mark Zuckerberg",
-      "title": "From One Instagram Post to a Crabbing Community",
-      "published": "2026-11-19T17:07:05+00:00",
-      "source": "Meta",
-      "type": "Talk",
-      "thumb": "https://i.ytimg.com/vi/WBfAcp5AWbE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WBfAcp5AWbE"
     },
     {
       "videoId": "QJ0AfOosQQU",
